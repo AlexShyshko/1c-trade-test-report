@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:ExternalReport xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="f5bbfa6c-b8de-4477-8318-e860ca3230c8">
+  <producedTypes>
+    <objectType typeId="3ba71d12-ea2c-49f0-829d-c5baf959aba7" valueTypeId="24167910-f5a3-44f5-9b54-1394b0f71393"/>
+  </producedTypes>
+  <name>ОтчетВВалютах</name>
+  <synonym>
+    <key>ru</key>
+    <value>Отчет в валютах</value>
+  </synonym>
+  <containedObjects classId="e41aff26-25cf-4bb6-b6c1-3f478a75f374" objectId="c6c9a702-27c7-4e0e-915b-463d4cddb92d"/>
+  <mainDataCompositionSchema>ExternalReport.ОтчетВВалютах.Template.ОсновнаяСхемаКомпоновкиДанных</mainDataCompositionSchema>
+  <templates uuid="45bd75c7-34d4-483f-8d87-20900fb58fdb">
+    <name>ОсновнаяСхемаКомпоновкиДанных</name>
+    <synonym>
+      <key>ru</key>
+      <value>Основная схема компоновки данных</value>
+    </synonym>
+    <templateType>DataCompositionSchema</templateType>
+  </templates>
+</mdclass:ExternalReport>
